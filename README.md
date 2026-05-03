@@ -57,7 +57,7 @@ GenAI_Chatbot_Project/
 ### 1️⃣ Clone Repository
 
 ```
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/kusuma990/GenAI_Chatbot_project.git
 cd your-repo-name
 ```
 
